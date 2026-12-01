@@ -125,7 +125,7 @@ redirect_from:
   <ul class="home-service-list">
     <li>
       <span class="home-service-list__label">Recognition</span>
-      <p>NeurIPS 2026 Top Reviewer</p>
+      <p>NeurIPS 2026 E&D Track Top Reviewer</p>
     </li>
     <li>
       <span class="home-service-list__label">Conference Service</span>
