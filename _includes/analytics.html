@@ -15,3 +15,18 @@
 <!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8a76b82e432b4ad486b1dfe9ffc64b10"}'></script>
 <!-- End Cloudflare Web Analytics -->
+
+<!-- Regional page views -->
+<script>
+(() => {
+  const base = "";
+  const path = location.pathname;
+  if (location.origin !== "https://rookiie.github.io" ||
+      !(path === base || path.startsWith(base + "/"))) return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
+  fetch("https://snowy-disk-fa70.rookiie-xu.workers.dev/pv", {
+    method: "POST", credentials: "omit", referrerPolicy: "no-referrer",
+    keepalive: true
+  }).catch(() => {});
+})();
+</script>
