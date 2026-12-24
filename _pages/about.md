@@ -125,7 +125,7 @@ redirect_from:
   <ul class="home-service-list">
     <li>
       <span class="home-service-list__label">Recognition</span>
-      <p>NeurIPS 2026 E&D Track Top Reviewer</p>
+      <p><a href="https://nips.cc/Conferences/2026/ProgramCommittee#evaluations-datasets-reviewer" target="_blank" rel="noopener">NeurIPS 2026 E&amp;D Track Top Reviewer</a></p>
     </li>
     <li>
       <span class="home-service-list__label">Conference Service</span>
